@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#121212"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Button
+        android:id="@+id/doKey"
+        android:text="Do"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="200dp"/>
+
+    <Button
+        android:id="@+id/reKey"
+        android:text="Re"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="200dp"/>
+
+    <Button
+        android:id="@+id/miKey"
+        android:text="Mi"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="200dp"/>
+
+</LinearLayout>
